@@ -1,0 +1,66 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: black;
+}
+
+#container {
+    width: 600px;
+    height: 650px;
+    background-image: linear-gradient(red, blue, green);
+    background-size: cover;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+#bank-app {
+    width: 320px;
+    margin: 0 auto;
+    background-color: rgba(97, 109, 19, 0.7);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 10px 20px 40px rgba(100, 200, 200, 0.8);
+    color: white;
+    text-align: center;
+}
+
+#inputs input,
+#inputs select {
+    width: 90%;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+#add-entry {
+    width: 95%;
+    padding: 10px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#entries ul {
+    list-style: none;
+    padding: 0;
+}
+
+#entries li {
+    background: rgba(255, 255, 255, 0.1);
+    margin: 5px 0;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5px;
+}
+
+.delete {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 3px;
+}
